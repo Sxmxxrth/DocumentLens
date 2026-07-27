@@ -1,0 +1,4 @@
+# Production settings for DocumentLens
+app_name: DocumentLens
+version: 1.0.0
+environment: production

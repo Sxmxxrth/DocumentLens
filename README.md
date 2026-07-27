@@ -23,3 +23,29 @@ This project uses Streamlit, ChromaDB, and Mistral to answer questions from a lo
 
 - The first run will build the vector store from the PDF and save it under `chroma_db/`.
 - Later runs will reuse the saved embeddings.
+
+
+## 📁 Production Directory Structure
+
+```text
+📁 DocumentLens/
+├── 📄 README.md
+├── 📄 app.py
+├── 📁 config/
+│   └── 📄 settings.yaml
+├── 📄 requirements.txt
+├── 📁 src/
+│   ├── 📄 __init__.py
+│   └── 📄 config.py
+└── 📁 tests/
+    ├── 📄 __init__.py
+    └── 📄 test_smoke.py
+```
+
+## 🧪 Running Automated Tests
+
+To run the automated production test suite, execute:
+
+```bash
+pytest tests/  # or python -m unittest discover -s tests
+```
